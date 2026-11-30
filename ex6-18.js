@@ -1,4 +1,4 @@
-function gazo618()
+function gazou618()
 {document.getElementById('who618').innerHTML=
 '<img src="./image/mizu.png" alt="液体" class="imagechange618">'
 ;}
