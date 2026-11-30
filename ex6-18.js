@@ -8,4 +8,3 @@ function imgchange618()
 '<img src="./image/ice.png" alt="固体" class="imagechange618">'
 ;}
 
-setTimeout("imagechange618()",3000); }
