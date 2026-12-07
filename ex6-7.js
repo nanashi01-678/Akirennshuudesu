@@ -1,7 +1,7 @@
-var who67 = 'world';'レイ';'シンジ';'アスカ';
+var who67 = 'world';
 function sayhello67() {
 alert('Hello, ' + who67 + '!');
 }
-function someone(x) {
+function someone67(x) {
 who67 = x;
 }
